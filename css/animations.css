@@ -1,0 +1,156 @@
+/* ============================================================
+   PULSE BI — animations.css
+   Scroll-triggered fade-ins, hover transitions, keyframes
+   ============================================================ */
+
+/* ── Fade-in on scroll base state ────────────────────────── */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Staggered children */
+.fade-in-group .fade-in:nth-child(1) { transition-delay: 0ms;   }
+.fade-in-group .fade-in:nth-child(2) { transition-delay: 100ms; }
+.fade-in-group .fade-in:nth-child(3) { transition-delay: 200ms; }
+.fade-in-group .fade-in:nth-child(4) { transition-delay: 300ms; }
+.fade-in-group .fade-in:nth-child(5) { transition-delay: 400ms; }
+
+/* Slide-in from left */
+.slide-in-left {
+  opacity: 0;
+  transform: translateX(-32px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.slide-in-left.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Slide-in from right */
+.slide-in-right {
+  opacity: 0;
+  transform: translateX(32px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.slide-in-right.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+/* Scale up */
+.scale-in {
+  opacity: 0;
+  transform: scale(0.92);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.scale-in.visible {
+  opacity: 1;
+  transform: scale(1);
+}
+
+/* ── Hero entrance ────────────────────────────────────────── */
+@keyframes heroFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-animate {
+  animation: heroFadeUp 0.8s ease forwards;
+}
+
+.hero-animate:nth-child(1) { animation-delay: 0.1s; opacity: 0; }
+.hero-animate:nth-child(2) { animation-delay: 0.25s; opacity: 0; }
+.hero-animate:nth-child(3) { animation-delay: 0.4s; opacity: 0; }
+.hero-animate:nth-child(4) { animation-delay: 0.55s; opacity: 0; }
+.hero-animate:nth-child(5) { animation-delay: 0.7s; opacity: 0; }
+
+/* ── Floating pulse on accent elements ───────────────────── */
+@keyframes floatPulse {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-8px); }
+}
+
+.float {
+  animation: floatPulse 5s ease-in-out infinite;
+}
+
+/* ── Shimmer on stat pills ───────────────────────────────── */
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+
+/* ── Decorative shape animations ──────────────────────────── */
+@keyframes rotateSlow {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(360deg); }
+}
+
+@keyframes rotateSlowr {
+  from { transform: rotate(0deg); }
+  to   { transform: rotate(-360deg); }
+}
+
+.deco-rotate       { animation: rotateSlow  40s linear infinite; }
+.deco-rotate-rev   { animation: rotateSlowr 55s linear infinite; }
+
+/* ── Gradient border glow ─────────────────────────────────── */
+@keyframes borderGlow {
+  0%   { border-color: rgba(244, 162, 97, 0.15); }
+  50%  { border-color: rgba(244, 162, 97, 0.45); }
+  100% { border-color: rgba(244, 162, 97, 0.15); }
+}
+
+.glow-border {
+  animation: borderGlow 3s ease-in-out infinite;
+}
+
+/* ── Step connector pulse ─────────────────────────────────── */
+@keyframes arrowPulse {
+  0%, 100% { opacity: 0.4; transform: translateX(0); }
+  50%       { opacity: 1;   transform: translateX(4px); }
+}
+
+.arrow-pulse {
+  animation: arrowPulse 2s ease-in-out infinite;
+}
+
+/* ── Respect reduced motion ───────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .fade-in,
+  .slide-in-left,
+  .slide-in-right,
+  .scale-in {
+    opacity: 1;
+    transform: none;
+  }
+
+  .hero-animate {
+    opacity: 1;
+    animation: none;
+  }
+}

@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Pulse BI — The AI-powered business intelligence layer built for African entrepreneurs. Connect your tools. Get told what to do next." />
+  <title>Pulse BI — Connect your tools. Get told what to do next.</title>
+
+  <!-- Lucide Icons CDN loaded in body to ensure createIcons() runs after script is ready -->
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       WAITLIST MODAL
+  ════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="waitlist-modal" role="dialog" aria-modal="true" aria-label="Join the Waitlist">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Join the Waitlist</h3>
+        <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLSdMun6M1VzKyMNx6cfv341u8CBePmYoMi-ZbzXMi1qr2qPQmA/viewform?embedded=true"
+          title="Pulse BI Waitlist Form"
+          loading="lazy"
+          sandbox="allow-scripts allow-forms allow-same-origin allow-popups"
+        >Loading…</iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo" aria-label="Pulse BI home">Pulse <span>BI</span></a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="#waitlist" class="btn-primary" data-waitlist>
+          <i data-lucide="rocket" width="15" height="15"></i>
+          Join Waitlist
+        </a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-works.html">How It Works</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a href="#waitlist" class="btn-primary" data-waitlist>
+      <i data-lucide="rocket" width="15" height="15"></i>
+      Join Waitlist
+    </a>
+  </div>
+
+  <div class="nav-spacer"></div>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════════════
+         HERO
+    ════════════════════════════════════════════════════════ -->
+    <section class="hero-section" aria-label="Hero">
+      <!-- Decorative background shapes -->
+      <div class="deco-shapes" aria-hidden="true">
+        <svg width="100%" height="100%" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="g1" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#F4A261" stop-opacity="0.08"/>
+              <stop offset="100%" stop-color="#F4A261" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="g2" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#2A9D8F" stop-opacity="0.07"/>
+              <stop offset="100%" stop-color="#2A9D8F" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="20%" cy="40%" rx="380" ry="340" fill="url(#g1)" />
+          <ellipse cx="80%" cy="30%" rx="300" ry="280" fill="url(#g2)" />
+          <circle cx="90%" cy="75%" r="180" fill="none" stroke="#F4A261" stroke-width="1" stroke-opacity="0.06" class="deco-rotate"/>
+          <circle cx="90%" cy="75%" r="130" fill="none" stroke="#F4A261" stroke-width="1" stroke-opacity="0.1" class="deco-rotate-rev"/>
+          <polygon points="80,40 160,200 0,200" fill="none" stroke="#2A9D8F" stroke-width="1" stroke-opacity="0.1" transform="translate(50, 600) rotate(20)"/>
+          <rect x="1050" y="100" width="120" height="120" rx="20" fill="none" stroke="#E76F51" stroke-width="1" stroke-opacity="0.08" transform="rotate(15 1110 160)"/>
+        </svg>
+      </div>
+
+      <div class="container hero-content">
+        <span class="section-label hero-animate">AI-Powered Business Intelligence</span>
+
+        <h1 class="hero-headline hero-animate">
+          Connect your tools.<br/>
+          Get told what<br class="hero-br"/> to do next.
+        </h1>
+
+        <p class="hero-sub hero-animate">
+          The AI-powered business intelligence layer built for African entrepreneurs — delivering insights in plain language, on WhatsApp.
+        </p>
+
+        <div class="hero-cta hero-animate">
+          <a href="#waitlist" class="btn-primary" data-waitlist>
+            <i data-lucide="rocket" width="16" height="16"></i>
+            Join the Waitlist
+          </a>
+          <a href="how-it-works.html" class="btn-outline">
+            See how it works
+            <i data-lucide="arrow-right" width="15" height="15"></i>
+          </a>
+        </div>
+
+        <div class="hero-stats hero-animate">
+          <span class="stat-pill">
+            <span class="stat-dot"></span>
+            60M+ SMBs in West Africa
+          </span>
+          <span class="stat-pill">
+            <span class="stat-dot" style="background:var(--teal)"></span>
+            $803M African AI funding
+          </span>
+          <span class="stat-pill">
+            <span class="stat-dot" style="background:var(--red-orange)"></span>
+            0 direct competitors
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         HOW IT WORKS (teaser)
+    ════════════════════════════════════════════════════════ -->
+    <section class="section section--alt" id="how-it-works-teaser" aria-label="How it works">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-label fade-in">How It Works</span>
+          <h2 class="fade-in">Three steps to clarity.</h2>
+          <p class="fade-in">Stop juggling spreadsheets and gut feel. Pulse BI connects your data, analyses it, and delivers clear next actions.</p>
+        </div>
+
+        <div class="steps-row fade-in-group">
+          <!-- Step 1 -->
+          <div class="step fade-in">
+            <div class="step-icon-wrap" style="background:rgba(244,162,97,0.08);color:var(--accent)">
+              <i data-lucide="plug-zap" width="28" height="28"></i>
+            </div>
+            <div class="step-number">1</div>
+            <h3>Connect</h3>
+            <p>Link Paystack, Google Sheets, WhatsApp, Instagram, bank statements, and paper records.</p>
+          </div>
+
+          <div class="step-arrow arrow-pulse" aria-hidden="true">
+            <i data-lucide="arrow-right" width="22" height="22"></i>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step fade-in">
+            <div class="step-icon-wrap" style="background:rgba(42,157,143,0.08);color:var(--teal)">
+              <i data-lucide="brain" width="28" height="28"></i>
+            </div>
+            <div class="step-number" style="border-color:var(--teal);color:var(--teal);background:rgba(42,157,143,0.1)">2</div>
+            <h3>AI Analyses</h3>
+            <p>Our AI normalises your data, detects anomalies, and builds a unified picture of your business.</p>
+          </div>
+
+          <div class="step-arrow arrow-pulse" aria-hidden="true">
+            <i data-lucide="arrow-right" width="22" height="22"></i>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step fade-in">
+            <div class="step-icon-wrap" style="background:rgba(231,111,81,0.08);color:var(--red-orange)">
+              <i data-lucide="message-circle" width="28" height="28"></i>
+            </div>
+            <div class="step-number" style="border-color:var(--red-orange);color:var(--red-orange);background:rgba(231,111,81,0.1)">3</div>
+            <h3>Get Recommendations</h3>
+            <p>View results and recommendations on your dashboard and WhatsApp digest so you're informed on your business on the go.</p>
+          </div>
+        </div>
+
+        <div style="text-align:center;margin-top:var(--space-xl)">
+          <a href="how-it-works.html" class="learn-more fade-in">
+            See the full breakdown
+            <i data-lucide="arrow-right" width="15" height="15"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         FEATURES
+    ════════════════════════════════════════════════════════ -->
+    <section class="section" id="features" aria-label="Features">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-label fade-in">Product</span>
+          <h2 class="fade-in">Everything your business needs to know.</h2>
+          <p class="fade-in">MVP 1 delivers three tightly integrated intelligence modules — built specifically for African SMBs.</p>
+        </div>
+
+        <div class="cards-grid fade-in-group">
+          <!-- Card 1 -->
+          <div class="feature-card accent-orange fade-in">
+            <div class="card-icon">
+              <i data-lucide="trending-up" width="22" height="22"></i>
+            </div>
+            <h3>Sales &amp; Marketing Intelligence</h3>
+            <ul>
+              <li><i data-lucide="check" width="14" height="14"></i> Revenue snapshot from Paystack + bank</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Sales funnel from WhatsApp &amp; Instagram</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Top customer analysis</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Campaign → sales attribution</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Sales velocity alerts</li>
+            </ul>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="feature-card accent-teal fade-in">
+            <div class="card-icon">
+              <i data-lucide="bar-chart-2" width="22" height="22"></i>
+            </div>
+            <h3>Finance Intelligence</h3>
+            <ul>
+              <li><i data-lucide="check" width="14" height="14"></i> Cash flow + 30-day forecast</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Auto expense categorisation</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Profit margin per product</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Invoice &amp; payment tracker</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Cost vs revenue alerts</li>
+            </ul>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="feature-card accent-red fade-in">
+            <div class="card-icon">
+              <i data-lucide="database" width="22" height="22"></i>
+            </div>
+            <h3>Unified Data Hub</h3>
+            <ul>
+              <li><i data-lucide="check" width="14" height="14"></i> Photo OCR for paper records</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Voice input → structured data</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Bank PDF parsing</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Multi-source normalisation</li>
+              <li><i data-lucide="check" width="14" height="14"></i> Data health score</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Key differentiator -->
+        <div class="fade-in" style="margin-top:var(--space-xl);background:rgba(244,162,97,0.04);border:1px solid rgba(244,162,97,0.15);border-radius:var(--radius-md);padding:var(--space-md) var(--space-lg);display:flex;align-items:flex-start;gap:1rem;">
+          <i data-lucide="zap" width="20" height="20" style="color:var(--accent);flex-shrink:0;margin-top:3px"></i>
+          <p style="max-width:none;opacity:1;font-size:0.9rem;line-height:1.7;">
+            <strong style="color:var(--accent)">Key differentiator:</strong> First BI tool to treat WhatsApp, Paystack, paper records &amp; Instagram as first-class data sources — the way African businesses actually operate.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         WAITLIST CTA
+    ════════════════════════════════════════════════════════ -->
+    <section class="section section--alt" id="waitlist" aria-label="Join waitlist">
+      <div class="container">
+        <div class="cta-block fade-in">
+          <span class="section-label" style="display:block;margin-bottom:var(--space-sm)">Early Access</span>
+          <h2>Be the first to know when we launch.</h2>
+          <p>We're building for African entrepreneurs. Join the waitlist and help shape the product.</p>
+          <a href="#waitlist" class="btn-primary" data-waitlist>
+            <i data-lucide="rocket" width="16" height="16"></i>
+            Join the Waitlist
+          </a>
+          <p style="margin-top:var(--space-sm);font-size:0.8rem;color:var(--muted);margin-inline:auto">No spam. Just a heads-up when we're ready.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo">Pulse <span style="color:var(--accent)">BI</span></div>
+          <p class="tagline">Connect your tools.<br>Get told what to do next.</p>
+          <a href="mailto:sophieoyiza@gmail.com" class="email">sophieoyiza@gmail.com</a>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#waitlist" data-waitlist>Join Waitlist</a></li>
+            <li><a href="about.html#team">Team</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>Built for Africa. Powered by AI.</span>
+        <span>&copy; 2026 Pulse BI. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    if (typeof lucide !== 'undefined') lucide.createIcons();
+  </script>
+
+  <style>
+    /* ── Hero section ─────────────────────────────────────── */
+    .hero-section {
+      position: relative;
+      min-height: calc(100vh - 68px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      padding-block: var(--space-2xl);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 1;
+      max-width: 760px;
+    }
+
+    .hero-headline {
+      font-size: clamp(2.4rem, 6.5vw, 4.5rem);
+      line-height: 1.08;
+      margin-bottom: var(--space-md);
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: var(--text);
+      opacity: 0.75;
+      max-width: 52ch;
+      margin-bottom: var(--space-lg);
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+      margin-bottom: var(--space-lg);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+
+    @media (min-width: 600px) {
+      .hero-br { display: none; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-section {
+        min-height: auto;
+        padding-block: var(--space-xl) var(--space-lg);
+        align-items: flex-start;
+      }
+
+      .hero-cta {
+        flex-direction: column;
+      }
+
+      .hero-cta .btn-primary,
+      .hero-cta .btn-outline {
+        width: 100%;
+        justify-content: center;
+      }
+    }
+  </style>
+</body>
+</html>

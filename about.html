@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Pulse BI — built by Africans, for Africa. Meet the team behind the AI-powered BI layer for African entrepreneurs." />
+  <title>About — Pulse BI</title>
+
+  <!-- Lucide Icons CDN loaded in body to ensure createIcons() runs after script is ready -->
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="stylesheet" href="css/nav.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════
+       WAITLIST MODAL
+  ════════════════════════════════════════════════════════ -->
+  <div class="modal-overlay" id="waitlist-modal" role="dialog" aria-modal="true" aria-label="Join the Waitlist">
+    <div class="modal">
+      <div class="modal-header">
+        <h3>Join the Waitlist</h3>
+        <button class="modal-close" id="modal-close-btn" aria-label="Close modal">
+          <i data-lucide="x" width="18" height="18"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <iframe
+          src="https://docs.google.com/forms/d/e/1FAIpQLSdMun6M1VzKyMNx6cfv341u8CBePmYoMi-ZbzXMi1qr2qPQmA/viewform?embedded=true"
+          title="Pulse BI Waitlist Form"
+          loading="lazy"
+          sandbox="allow-scripts allow-forms allow-same-origin allow-popups"
+        >Loading…</iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════════════════ -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="navbar-inner">
+      <a href="index.html" class="nav-logo" aria-label="Pulse BI home">Pulse <span>BI</span></a>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="how-it-works.html">How It Works</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+
+      <div class="nav-right">
+        <a href="#waitlist" class="btn-primary" data-waitlist>
+          <i data-lucide="rocket" width="15" height="15"></i>
+          Join Waitlist
+        </a>
+      </div>
+
+      <button class="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="how-it-works.html">How It Works</a></li>
+      <li><a href="about.html">About</a></li>
+    </ul>
+    <a href="#waitlist" class="btn-primary" data-waitlist>
+      <i data-lucide="rocket" width="15" height="15"></i>
+      Join Waitlist
+    </a>
+  </div>
+
+  <div class="nav-spacer"></div>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════════════════
+         PAGE HERO
+    ════════════════════════════════════════════════════════ -->
+    <section class="page-hero section" aria-label="About header">
+      <div class="deco-shapes" aria-hidden="true">
+        <svg width="100%" height="100%" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <radialGradient id="ag1" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#E76F51" stop-opacity="0.07"/>
+              <stop offset="100%" stop-color="#E76F51" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="ag2" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="#F4A261" stop-opacity="0.06"/>
+              <stop offset="100%" stop-color="#F4A261" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="85%" cy="40%" rx="360" ry="280" fill="url(#ag1)" />
+          <ellipse cx="10%" cy="60%" rx="280" ry="220" fill="url(#ag2)" />
+          <rect x="900" y="60" width="100" height="100" rx="16" fill="none" stroke="#E76F51" stroke-width="1" stroke-opacity="0.1" transform="rotate(12 950 110)" class="deco-rotate"/>
+          <polygon points="0,0 60,0 30,52" fill="none" stroke="#2A9D8F" stroke-width="1" stroke-opacity="0.1" transform="translate(80, 350) rotate(10)"/>
+        </svg>
+      </div>
+      <div class="container" style="position:relative;z-index:1">
+        <span class="section-label hero-animate">Built by Africans, for Africa</span>
+        <h1 class="hero-animate" style="max-width:16ch">The team behind Pulse BI.</h1>
+        <p class="hero-animate" style="font-size:1.1rem;margin-top:var(--space-sm);max-width:52ch">We're building the data-driven advantage that 60 million African businesses have never had access to — until now.</p>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         MISSION
+    ════════════════════════════════════════════════════════ -->
+    <section class="section section--alt" aria-label="Mission">
+      <div class="container">
+        <div class="section-header centered" style="margin-bottom:var(--space-lg)">
+          <span class="section-label fade-in">Our Mission</span>
+        </div>
+
+        <div class="mission-block fade-in">
+          <i data-lucide="globe" width="32" height="32" style="color:var(--accent);margin-inline:auto;margin-bottom:var(--space-md)"></i>
+          <p>
+            Pulse BI exists because 60 million African businesses deserve the same data-driven advantage as Fortune 500 companies — without needing an analyst, a data team, or enterprise software.
+          </p>
+        </div>
+
+        <!-- Supporting stats -->
+        <div class="mission-stats fade-in-group">
+          <div class="mission-stat fade-in">
+            <div class="mission-stat-number">60M+</div>
+            <div class="mission-stat-label">SMBs in West Africa currently without proper BI tools</div>
+          </div>
+          <div class="mission-stat fade-in">
+            <div class="mission-stat-number">75%</div>
+            <div class="mission-stat-label">of African SMBs fail within 2 years — poor decisions are the #1 cause</div>
+          </div>
+          <div class="mission-stat fade-in">
+            <div class="mission-stat-number">93%</div>
+            <div class="mission-stat-label">of Nigerian organisations have started AI adoption — yet most still lack insight</div>
+          </div>
+        </div>
+
+        <blockquote class="market-quote fade-in">
+          <i data-lucide="quote" width="20" height="20" style="color:var(--accent);flex-shrink:0;margin-top:4px"></i>
+          <p>"A typical Nigerian business manages finances on one platform, customers on another, marketing on a third — data silos make it impossible to get a coherent view of the business."</p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         TEAM
+    ════════════════════════════════════════════════════════ -->
+    <section class="section" id="team" aria-label="Team">
+      <div class="container">
+        <div class="section-header centered">
+          <span class="section-label fade-in">The Team</span>
+          <h2 class="fade-in">Operators, designers, and engineers.</h2>
+          <p class="fade-in">We've spent years building products and supporting businesses across Africa. Pulse BI is the tool we wish had existed.</p>
+        </div>
+
+        <div class="team-grid fade-in-group">
+
+          <!-- Sophia -->
+          <div class="team-card fade-in">
+            <div class="avatar avatar-orange">SA</div>
+            <p class="role">Founder &amp; CEO</p>
+            <h3>Sophia Ahuoyiza Abubakr</h3>
+            <ul>
+              <li>
+                <i data-lucide="briefcase" width="13" height="13"></i>
+                6+ years software &amp; product leadership
+              </li>
+              <li>
+                <i data-lucide="zap" width="13" height="13"></i>
+                Product Lead at Bolt (West Africa)
+              </li>
+              <li>
+                <i data-lucide="heart" width="13" height="13"></i>
+                Founder, Tabi Empowerment Foundation
+              </li>
+              <li>
+                <i data-lucide="users" width="13" height="13"></i>
+                60+ African businesses supported with AI tools
+              </li>
+            </ul>
+          </div>
+
+          <!-- Chidinma -->
+          <div class="team-card fade-in">
+            <div class="avatar avatar-teal">CN</div>
+            <p class="role">Co-Founder &amp; CPO</p>
+            <h3>Chidinma Nwachukwu</h3>
+            <ul>
+              <li>
+                <i data-lucide="pen-tool" width="13" height="13"></i>
+                6+ years product design &amp; UX research
+              </li>
+              <li>
+                <i data-lucide="smartphone" width="13" height="13"></i>
+                Specialist in mobile-first, non-technical UX
+              </li>
+              <li>
+                <i data-lucide="signal" width="13" height="13"></i>
+                Low-bandwidth design expertise for African SMBs
+              </li>
+              <li>
+                <i data-lucide="search" width="13" height="13"></i>
+                Strong UX research methodology
+              </li>
+            </ul>
+          </div>
+
+          <!-- Sunday -->
+          <div class="team-card fade-in">
+            <div class="avatar avatar-red">SN</div>
+            <p class="role">Co-Founder &amp; CTO</p>
+            <h3>Sunday Jacob Nwanyim</h3>
+            <ul>
+              <li>
+                <i data-lucide="cpu" width="13" height="13"></i>
+                ML Architect III · Thermo Fisher Scientific
+              </li>
+              <li>
+                <i data-lucide="graduation-cap" width="13" height="13"></i>
+                MS Business Analytics · Emory University
+              </li>
+              <li>
+                <i data-lucide="graduation-cap" width="13" height="13"></i>
+                MS Information Technology · Carnegie Mellon
+              </li>
+              <li>
+                <i data-lucide="award" width="13" height="13"></i>
+                MINDS Africa Scholar (CMU Africa)
+              </li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════
+         CTA
+    ════════════════════════════════════════════════════════ -->
+    <section class="section section--alt" aria-label="Call to action">
+      <div class="container">
+        <div class="cta-block fade-in">
+          <h2>60 million businesses deserve better.</h2>
+          <p>Join the waitlist and help us build the product that levels the playing field for African entrepreneurs.</p>
+          <a href="#waitlist" class="btn-primary" data-waitlist>
+            <i data-lucide="rocket" width="16" height="16"></i>
+            Join the Waitlist
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <div class="logo">Pulse <span style="color:var(--accent)">BI</span></div>
+          <p class="tagline">Connect your tools.<br>Get told what to do next.</p>
+          <a href="mailto:sophieoyiza@gmail.com" class="email">sophieoyiza@gmail.com</a>
+        </div>
+        <div class="footer-nav">
+          <h4>Pages</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="how-it-works.html">How It Works</a></li>
+            <li><a href="about.html">About</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="#waitlist" data-waitlist>Join Waitlist</a></li>
+            <li><a href="about.html#team">Team</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>Built for Africa. Powered by AI.</span>
+        <span>&copy; 2026 Pulse BI. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/nav.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script>
+    if (typeof lucide !== 'undefined') lucide.createIcons();
+  </script>
+
+  <style>
+    /* ── About page scoped styles ─────────────────────────── */
+    .mission-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: var(--space-md);
+      margin-top: var(--space-xl);
+      margin-bottom: var(--space-xl);
+    }
+
+    .mission-stat {
+      text-align: center;
+      padding: var(--space-lg);
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+    }
+
+    .mission-stat-number {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-weight: 700;
+      font-size: clamp(2rem, 4vw, 2.8rem);
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 0.5rem;
+    }
+
+    .mission-stat-label {
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .market-quote {
+      display: flex;
+      align-items: flex-start;
+      gap: 1rem;
+      background: rgba(42, 157, 143, 0.04);
+      border: 1px solid rgba(42, 157, 143, 0.15);
+      border-radius: var(--radius-md);
+      padding: var(--space-md) var(--space-lg);
+      max-width: 700px;
+      margin-inline: auto;
+    }
+
+    .market-quote p {
+      font-size: 0.95rem;
+      font-style: italic;
+      color: var(--text);
+      opacity: 0.8;
+      max-width: none;
+    }
+
+    @media (max-width: 768px) {
+      .mission-stats {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .market-quote {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</body>
+</html>
